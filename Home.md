@@ -5,14 +5,14 @@ Welcome to the PrintStreamer project documentation! This wiki contains comprehen
 ## 📚 Documentation Index
 
 ### 🚀 Getting Started
-- [Quick Start Guide](archive/QUICKSTART) - Get up and running quickly
+- [Quick Start Guide](QUICKSTART) - Get up and running quickly
 - [Project Summary](features/documentation/PROJECT_SUMMARY) - High-level project overview
 - [Architecture Overview](features/architecture/ARCHITECTURE) - System architecture and design
 
 ### 🔧 Technical Documentation
 - [Data Flow Architecture](features/architecture/data_flow/DATAFLOW_ARCHITECTURE) - How data flows through the system
 - [YouTube Integration](features/architecture/YOUTUBE_ARCHITECTURE_ANALYSIS) - YouTube API integration details
-- [API Endpoints](archive/ENDPOINT_REFERENCE) - Complete API reference
+- [API Endpoints](ENDPOINT_REFERENCE) - Complete API reference
 - [Docker Deployment](features/documentation/DOCKER_RELEASE) - Container deployment guide
 
 ### 🎯 Features
@@ -22,12 +22,12 @@ Welcome to the PrintStreamer project documentation! This wiki contains comprehen
 
 ### 🔄 Development
 - [Implementation Plans](features/architecture/data_flow/IMPLEMENTATION_PLAN) - Development roadmap
-- [Refactoring Notes](archive/REFACTORING_COMPLETE) - Code refactoring documentation
-- [Validation Reports](archive/VALIDATION_REPORT) - Testing and validation results
+- [Refactoring Notes](REFACTORING_COMPLETE) - Code refactoring documentation
+- [Validation Reports](VALIDATION_REPORT) - Testing and validation results
 
 ### 🐛 Troubleshooting
 - [Bug Fixes](features/fixes/README) - Bug fixes and patches
-- [Documentation Audit](archive/DOCUMENTATION_AUDIT) - Documentation completeness check
+- [Documentation Audit](DOCUMENTATION_AUDIT) - Documentation completeness check
 
 ---
 

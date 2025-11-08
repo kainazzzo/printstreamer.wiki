@@ -1,7 +1,7 @@
 ## Documentation
 
 - [Home](Home)
-- [Quick Start](archive/QUICKSTART)
+- [Quick Start](QUICKSTART)
 - [Project Summary](features/documentation/PROJECT_SUMMARY)
 - [Architecture Overview](features/architecture/ARCHITECTURE)
 
@@ -16,11 +16,11 @@
 ## Development
 
 - [Implementation Plan](features/architecture/data_flow/IMPLEMENTATION_PLAN)
-- [Validation Reports](archive/VALIDATION_REPORT)
+- [Validation Reports](VALIDATION_REPORT)
 - [Docker Deployment](features/documentation/DOCKER_RELEASE)
-- [Refactoring Notes](archive/REFACTORING_COMPLETE)
+- [Refactoring Notes](REFACTORING_COMPLETE)
 
 ## Fixes & Troubleshooting
 
 - [Bug Fixes](features/fixes/README)
-- [Documentation Audit](archive/DOCUMENTATION_AUDIT)
+- [Documentation Audit](DOCUMENTATION_AUDIT)
