@@ -73,7 +73,7 @@ Moonraker API (job status)
 
 ## Configuration
 
-PrintStreamer supports configuration via command-line switches, environment variables, or `appsettings.json`. See [QUICKSTART.md](./QUICKSTART) and [DOCKER_RELEASE.md](./DOCKER_RELEASE) for usage patterns.
+PrintStreamer supports configuration via command-line switches, environment variables, or `appsettings.json`. See [QUICKSTART.md](.-QUICKSTART) and [DOCKER_RELEASE.md](.-DOCKER_RELEASE) for usage patterns.
 
 ---
 
@@ -94,7 +94,7 @@ On first run, the app opens a browser for Google OAuth. The refresh token is sto
 
 ## Deployment
 
-See [DOCKER_RELEASE.md](./DOCKER_RELEASE) for Docker and secrets management. Multi-stage Docker builds are supported. For bare metal, use `dotnet publish` and run the output.
+See [DOCKER_RELEASE.md](.-DOCKER_RELEASE) for Docker and secrets management. Multi-stage Docker builds are supported. For bare metal, use `dotnet publish` and run the output.
 
 ---
 

@@ -59,7 +59,7 @@ Welcome to PrintStreamer - your complete solution for streaming 3D printer webca
 → See [DOCKER_RELEASE.md](DOCKER_RELEASE) for secure Docker and deployment
 
 #### Troubleshoot Issues
-→ See [QUICKSTART#troubleshooting](QUICKSTART.md#troubleshooting)
+→ See [QUICKSTART.md#troubleshooting](QUICKSTART#troubleshooting)
 
 ## 🗂️ File Reference
 
@@ -98,34 +98,34 @@ Welcome to PrintStreamer - your complete solution for streaming 3D printer webca
 
 ### For DevOps
 1. [DOCKER_RELEASE.md](DOCKER_RELEASE) - Secure Docker deployment
-2. [ARCHITECTURE#security](ARCHITECTURE.md#security) - Security setup
-3. [PROJECT_SUMMARY#troubleshooting](PROJECT_SUMMARY.md#troubleshooting) - Common issues
+2. [ARCHITECTURE.md#security](ARCHITECTURE#security) - Security setup
+3. [PROJECT_SUMMARY.md#troubleshooting](PROJECT_SUMMARY#troubleshooting) - Common issues
 
 ## 🔍 By Topic
 
 ### Configuration
-- Basic: [QUICKSTART#step-2](QUICKSTART.md#step-2-configure-source-1-minute)
-- Complete: [README#configuration](README.md#configuration)
-- Environment: [PROJECT_SUMMARY#environment-variables](PROJECT_SUMMARY.md#environment-variables)
-- Overlay & Filament: [PLANNED_FEATURES#stream-overlay-enhancements](PLANNED_FEATURES.md#stream-overlay-enhancements)
+- Basic: [QUICKSTART.md#step-2](QUICKSTART#step-2-configure-source-1-minute)
+- Complete: [README.md#configuration](README#configuration)
+- Environment: [PROJECT_SUMMARY.md#environment-variables](PROJECT_SUMMARY#environment-variables)
+- Overlay & Filament: [PLANNED_FEATURES.md#stream-overlay-enhancements](PLANNED_FEATURES#stream-overlay-enhancements)
 
 ### YouTube Setup
-- Quick: [QUICKSTART#step-4](QUICKSTART.md#step-4-setup-youtube-2-minutes)
-- Detailed: [README#youtube-api-setup](README.md#youtube-api-setup)
-- OAuth Flow: [ARCHITECTURE#authentication-flow](ARCHITECTURE.md#authentication-flow)
+- Quick: [QUICKSTART.md#step-4](QUICKSTART#step-4-setup-youtube-2-minutes)
+- Detailed: [README.md#youtube-api-setup](README#youtube-api-setup)
+- OAuth Flow: [ARCHITECTURE.md#authentication-flow](ARCHITECTURE#authentication-flow)
 
 ### Streaming Options
 - Examples: [STREAMER_EXAMPLES.md](STREAMER_EXAMPLES)
-- FFmpeg Details: [ARCHITECTURE#ffmpegstreamer](ARCHITECTURE.md#3-ffmpegstreamercs)
+- FFmpeg Details: [ARCHITECTURE.md#ffmpegstreamer](ARCHITECTURE#3-ffmpegstreamercs)
 
 ### Docker
-- Quick Start: [QUICKSTART#use-case-4](QUICKSTART.md#use-case-4-run-in-docker)
+- Quick Start: [QUICKSTART.md#use-case-4](QUICKSTART#use-case-4-run-in-docker)
 - Full Guide: [DOCKER_RELEASE.md](DOCKER_RELEASE)
-- Build Process: [ARCHITECTURE#deployment](ARCHITECTURE.md#deployment)
+- Build Process: [ARCHITECTURE.md#deployment](ARCHITECTURE#deployment)
 
 ### Troubleshooting
-- Common Issues: [QUICKSTART#troubleshooting](QUICKSTART.md#troubleshooting)
-- Detailed: [PROJECT_SUMMARY#troubleshooting](PROJECT_SUMMARY.md#troubleshooting)
+- Common Issues: [QUICKSTART.md#troubleshooting](QUICKSTART#troubleshooting)
+- Detailed: [PROJECT_SUMMARY.md#troubleshooting](PROJECT_SUMMARY#troubleshooting)
 
 ## 🎓 Learning Path
 
@@ -210,13 +210,13 @@ Legend: ✅ Supported | ⚠️ With caveats | ❌ Not supported | 🔜 Planned
 ## 🆘 Getting Help
 
 ### Documentation Not Helping?
-1. Check [QUICKSTART#troubleshooting](QUICKSTART.md#troubleshooting) first
-2. Review [PROJECT_SUMMARY#common-issues](PROJECT_SUMMARY.md#common-issues)
+1. Check [QUICKSTART.md#troubleshooting](QUICKSTART#troubleshooting) first
+2. Review [PROJECT_SUMMARY.md#common-issues](PROJECT_SUMMARY#common-issues)
 3. Enable verbose logging (add to Program.cs)
 4. Check ffmpeg output for encoding errors
 
 ### Want to Contribute?
-1. Read [PROJECT_SUMMARY#contributing](PROJECT_SUMMARY.md#contributing)
+1. Read [PROJECT_SUMMARY.md#contributing](PROJECT_SUMMARY#contributing)
 2. Understand [ARCHITECTURE.md](ARCHITECTURE)
 3. Follow existing code patterns
 4. Add tests and documentation
