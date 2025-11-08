@@ -154,7 +154,7 @@ docker run -p 8080:8080 \
 
 - [Docker Secrets Documentation](https://docs.docker.com/engine/swarm/secrets/)
 - [Google Cloud Console](https://console.cloud.google.com/apis/credentials)
-- [PrintStreamer README](./README)
+- [PrintStreamer README](./README.md)
 
 ---
 

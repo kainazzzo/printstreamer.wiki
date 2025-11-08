@@ -68,7 +68,7 @@ docs/
 
 **Total Documentation Files:** 13
 **Total Lines of Documentation:** ~3,500+
-**Core Architecture Files:** 4 (DATAFLOW_ARCHITECTURE.md, IMPLEMENTATION_PLAN.md, PIPELINE_QUICK_REFERENCE.md, ENDPOINT_REFERENCE)
+**Core Architecture Files:** 4 (DATAFLOW_ARCHITECTURE.md, IMPLEMENTATION_PLAN.md, PIPELINE_QUICK_REFERENCE.md, ENDPOINT_REFERENCE.md)
 **Redundant/Legacy Files:** 6
 **Consolidation Opportunity:** 40-50% reduction
 
