@@ -277,7 +277,7 @@ README_DATAFLOW.md (this file)
 
 ## 🎓 Recommended Reading Order
 
-1. This file (README_DATAFLOW.md) - 5 min
+1. This file (README_DATAFLOW) - 5 min
 2. QUICKSTART.md - 7 min
 3. DOCUMENTATION_SUMMARY.md - 10 min
 4. DATAFLOW_ARCHITECTURE.md (skim proposed architecture) - 20 min

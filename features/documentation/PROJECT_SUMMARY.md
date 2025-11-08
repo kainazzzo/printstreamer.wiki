@@ -274,13 +274,13 @@ ffmpeg -version
 
 | Document | Purpose |
 |----------|---------|
-| [README.md](README.md) | High-level guide, navigation, and links to all docs |
-| [QUICKSTART.md](QUICKSTART.md) | 5-minute setup, runtime configuration, troubleshooting |
-| [DOCKER_RELEASE.md](DOCKER_RELEASE.md) | Secure Docker build, secrets, and deployment best practices |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | Technical deep-dive, component details |
-| [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md) | Features, technologies, workflow, roadmap |
-| [STREAMER_EXAMPLES.md](STREAMER_EXAMPLES.md) | Usage patterns, real-world scenarios, code examples |
-| [DOCS_INDEX.md](DOCS_INDEX.md) | Documentation index and navigation |
+| [README.md](README) | High-level guide, navigation, and links to all docs |
+| [QUICKSTART.md](QUICKSTART) | 5-minute setup, runtime configuration, troubleshooting |
+| [DOCKER_RELEASE.md](DOCKER_RELEASE) | Secure Docker build, secrets, and deployment best practices |
+| [ARCHITECTURE.md](ARCHITECTURE) | Technical deep-dive, component details |
+| [PROJECT_SUMMARY.md](PROJECT_SUMMARY) | Features, technologies, workflow, roadmap |
+| [STREAMER_EXAMPLES.md](STREAMER_EXAMPLES) | Usage patterns, real-world scenarios, code examples |
+| [DOCS_INDEX.md](DOCS_INDEX) | Documentation index and navigation |
 
 ## 🎯 Future Roadmap
 
