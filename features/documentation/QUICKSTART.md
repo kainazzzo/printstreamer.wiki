@@ -214,8 +214,8 @@ sudo kill -9 <PID>
 ## 📖 Next Steps
 
 ### Want to Learn More?
-- Read [ARCHITECTURE.md](ARCHITECTURE.md) for technical details
-- See [STREAMER_EXAMPLES.md](STREAMER_EXAMPLES.md) for advanced usage
+- Read [ARCHITECTURE.md](ARCHITECTURE) for technical details
+- See [STREAMER_EXAMPLES.md](STREAMER_EXAMPLES) for advanced usage
 
 
 ### Want to Customize?
@@ -224,7 +224,7 @@ sudo kill -9 <PID>
 - Change port: Edit `Program.cs` line 82: `options.ListenAnyIP(8080)`
 
 ### Want to Deploy?
-- Use Docker: See [README.md](README.md#docker)
+- Use Docker: See [README.md](README#docker)
 - Run as systemd service: Create `/etc/systemd/system/printstreamer.service`
 - Use docker-compose: Create `docker-compose.yml` with restart policy
 

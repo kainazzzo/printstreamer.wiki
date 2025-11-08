@@ -104,11 +104,11 @@ export Stream__Source="http://printer.local/webcam/?action=stream"
 
 ## Documentation Index
 
-- **[QUICKSTART.md](./QUICKSTART.md)** — Fastest way to get streaming, with runtime configuration examples.
- - **[ARCHITECTURE.md](./ARCHITECTURE.md)** — Technical deep-dive and configuration system.
-- **[DOCKER_RELEASE.md](./DOCKER_RELEASE.md)** — Secure Docker build, secrets, and deployment best practices.
-- **[PROJECT_SUMMARY.md](./PROJECT_SUMMARY.md)** — Features, security, and development workflow.
-- **[STREAMER_EXAMPLES.md](./STREAMER_EXAMPLES.md)** — Usage patterns and real-world scenarios.
+- **[QUICKSTART.md](./QUICKSTART)** — Fastest way to get streaming, with runtime configuration examples.
+ - **[ARCHITECTURE.md](./ARCHITECTURE)** — Technical deep-dive and configuration system.
+- **[DOCKER_RELEASE.md](./DOCKER_RELEASE)** — Secure Docker build, secrets, and deployment best practices.
+- **[PROJECT_SUMMARY.md](./PROJECT_SUMMARY)** — Features, security, and development workflow.
+- **[STREAMER_EXAMPLES.md](./STREAMER_EXAMPLES)** — Usage patterns and real-world scenarios.
 
 ---
 
@@ -123,9 +123,9 @@ export Stream__Source="http://printer.local/webcam/?action=stream"
 
 ## Get Started
 
-1. **Read [QUICKSTART.md](./QUICKSTART.md)** for setup and runtime configuration.
-2. **See [DOCKER_RELEASE.md](./DOCKER_RELEASE.md)** for secure deployment and secrets management.
-3. **See [ARCHITECTURE.md](./ARCHITECTURE.md)** for technical details and configuration options.
+1. **Read [QUICKSTART.md](./QUICKSTART)** for setup and runtime configuration.
+2. **See [DOCKER_RELEASE.md](./DOCKER_RELEASE)** for secure deployment and secrets management.
+3. **See [ARCHITECTURE.md](./ARCHITECTURE)** for technical details and configuration options.
 
 Tip: Use `./scripts/run.sh` to run in Docker interactively for first-time OAuth. It auto-binds `tokens/youtube_token.json` so future runs are headless.
 
@@ -133,9 +133,9 @@ Tip: Use `./scripts/run.sh` to run in Docker interactively for first-time OAuth.
 
 ## Need Help?
 
-- Troubleshooting: See [QUICKSTART.md](./QUICKSTART.md#quick-troubleshooting)
-- Security: See [PROJECT_SUMMARY.md](./PROJECT_SUMMARY.md#security-notes)
-- Advanced: See [STREAMER_EXAMPLES.md](./STREAMER_EXAMPLES.md)
+- Troubleshooting: See [QUICKSTART.md](./QUICKSTART#quick-troubleshooting)
+- Security: See [PROJECT_SUMMARY.md](./PROJECT_SUMMARY#security-notes)
+- Advanced: See [STREAMER_EXAMPLES.md](./STREAMER_EXAMPLES)
 
 ---
 
