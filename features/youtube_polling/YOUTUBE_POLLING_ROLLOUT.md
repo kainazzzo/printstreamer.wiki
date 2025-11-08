@@ -15,8 +15,8 @@ Deploy YouTube API polling optimization that reduces quota consumption by ~80% w
 - [x] Build succeeds with no errors or warnings
 
 ### Documentation
-- [x] Design document created (`YOUTUBE_POLLING_DESIGN`)
-- [x] Configuration guide created (`YOUTUBE_POLLING_CONFIG`)
+- [x] Design document created (`YOUTUBE_POLLING_DESIGN.md`)
+- [x] Configuration guide created (`YOUTUBE_POLLING_CONFIG.md`)
 - [x] PLANNED_FEATURES.md updated with implementation notes
 - [x] Rollback procedure documented
 
