@@ -6,7 +6,7 @@ This repository contains comprehensive documentation that can be automatically s
 
 Documentation is organized in several locations:
 
-- **Root directory**: Main project documentation (`README.md`, `QUICKSTART.md`, etc.)
+- **Root directory**: Main project documentation (`README`, `QUICKSTART.md`, etc.)
 - **`features/`**: Feature-specific documentation
 - **`docs/`**: Wiki-specific files and index
 
@@ -80,7 +80,7 @@ Just commit and push the workflow files - the wiki will be created and populated
 
 **Exclude functionality:**
 - The action doesn't support file exclusion
-- Internal documentation files are renamed (e.g., `README_wiki_management.md`) to avoid wiki sync
+- Internal documentation files are renamed (e.g., `README_wiki_management`) to avoid wiki sync
 - Ensure the `docs/` directory exists and contains markdown files
 
 ---

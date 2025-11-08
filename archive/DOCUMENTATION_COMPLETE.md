@@ -328,7 +328,7 @@ All files are in the root directory:
 **Intentionally not in documentation** (to keep focused):
 
 - Detailed code comments (in actual implementation)
-- Historical context (see REFACTORING_COMPLETE.md)
+- Historical context (see REFACTORING_COMPLETE)
 - User-facing documentation (separate responsibility)
 - Performance tuning (can be added after implementation)
 - Advanced monitoring setup (can be added later)
